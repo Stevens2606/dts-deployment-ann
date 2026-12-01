@@ -1,0 +1,6 @@
+flask
+tensorflow-cpu
+tf_keras
+gunicorn
+pillow
+numpy
