@@ -1,6 +1,6 @@
 flask
-tensorflow-cpu
-tf_keras
+tensorflow==2.21.0
+tf_keras==2.21.0
 gunicorn
 pillow
 numpy
